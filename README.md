@@ -1,6 +1,12 @@
-# KGpip - A Scalable AutoML Approach Based on Graph Neural Networks
+# KGpip: A Scalable AutoML Approach Based on Graph Neural Networks
 
-AutoML systems build machine learning models automatically by performing a search over valid data transformations and learners, along with hyper-parameter optimization for each learner. Many AutoML systems use meta-learning to guide search for optimal pipelines.  In this work, we present a novel meta-learning system called KGpip which (1) builds a database of datasets and corresponding pipelines by mining thousands of scripts with program analysis, (2) uses dataset embeddings to find similar datasets in the database based on its content instead of metadata-based features, (3) models AutoML pipeline creation as a graph generation problem, to succinctly characterize the diverse pipelines seen for a single dataset. KGpip's meta-learning is a sub-component for AutoML systems. We demonstrate this by integrating KGpip with two AutoML systems. Our comprehensive evaluation using 121 datasets, including those used by the state-of-the-art systems, shows that KGpip significantly outperforms these systems.
+KGpip helps an AutoML system select the right pipeline for a new dataset. It learns from thousands of data science scripts. It finds similar datasets by their content and generates candidate pipelines as graphs. We integrated KGpip with FLAML and Auto-Sklearn.
+
+**Paper:** [A Scalable AutoML Approach Based on Graph Neural Networks](https://www.vldb.org/pvldb/vol15/p2428-helali.pdf), PVLDB 15(11), 2022. Joint work with IBM Research. [arXiv](https://arxiv.org/abs/2111.00083)
+
+**Main result:** KGpip performs significantly better than FLAML and Auto-Sklearn (p < 0.05) on 77 benchmark datasets. The full evaluation covers 121 datasets.
+
+[Install](#install-kgpip) | [Quickstart](#quickstart) | [Reproduce the results](#reproducing-our-results) | [Citation](#citing-our-work)
 
 ## Install KGpip
 
