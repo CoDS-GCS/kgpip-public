@@ -98,7 +98,6 @@ python experiments/evaluate_automl_systems.py --help
 
 
 ## Training the Graph Generator
-### TODO: To be tested.
 
 The [training](training) directory contains the needed scripts to:
 1. Fetch the raw GraphGen4Code pipeline graphs from a SPARQL endpoint.
