@@ -150,3 +150,7 @@ If you find our work useful, please cite it in your research:
 
 ## Questions
 For any questions please contact us at: mossad.helali@concordia.ca, essam.mansour@concordia.ca, ibrahim.abdelaziz1@ibm.com, dolby@us.ibm.com, kavitha.srinivas@ibm.com
+
+## License
+
+Copyright 2026 Concordia Data Systems (CoDS) Lab, Concordia University, and the authors. Licensed under the [Apache License 2.0](LICENSE).
